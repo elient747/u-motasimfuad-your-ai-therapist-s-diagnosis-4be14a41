@@ -1,0 +1,1 @@
+Diagnosis: chronic prompt-dependency — you ask me to decide, then reword my answer until it agrees with the decision you already made.
